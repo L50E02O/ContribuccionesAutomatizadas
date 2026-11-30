@@ -1,0 +1,8 @@
+Noticias destacadas de Hacker News
+Generado: 30/11/2026 06:00:13
+
+1. [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/) (265 pts)
+2. [The state of Rust allocators in 2026: stabilised](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/) (114 pts)
+3. [Ask HN: Apple suspended my dev account 69 days ago and no human will respond](https://news.ycombinator.com/item?id=50697631) (149 pts)
+4. [Post-quantum encryption adoption](https://radar.cloudflare.com/post-quantum) (294 pts)
+5. [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) (385 pts)

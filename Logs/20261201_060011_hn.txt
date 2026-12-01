@@ -1,0 +1,8 @@
+Noticias destacadas de Hacker News
+Generado: 01/12/2026 06:00:11
+
+1. [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) (667 pts)
+2. [Best Buy Putting 4K UHD Discs Back on Store Shelves](https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/) (437 pts)
+3. [Bob's Company](https://lucumr.pocoo.org/2026/11/28/bob/) (49 pts)
+4. [Cloudflare Clairic System One Extraction Models Are Now Open-Weight](https://blog.cloudflare.com/open-clairic/) (169 pts)
+5. [Hetzner Inference API](https://www.hetzner.com/ai/inference-api/) (160 pts)

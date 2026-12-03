@@ -1,0 +1,8 @@
+Noticias destacadas de Hacker News
+Generado: 03/12/2026 06:00:13
+
+1. [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org) (140 pts)
+2. [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) (2314 pts)
+3. [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) (828 pts)
+4. [Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios](https://github.com/welcome-to-the-sunny-side/misa77/tree/main) (42 pts)
+5. [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/) (933 pts)

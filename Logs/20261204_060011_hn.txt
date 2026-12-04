@@ -1,0 +1,8 @@
+Noticias destacadas de Hacker News
+Generado: 04/12/2026 06:00:11
+
+1. [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) (86 pts)
+2. [Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/) (265 pts)
+3. [An OS with no threads: The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/) (30 pts)
+4. [Avoiding embarrassment is getting expensive](https://tornikeo.com/avoiding-embarrassment/) (71 pts)
+5. [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai) (615 pts)

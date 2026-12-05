@@ -1,0 +1,8 @@
+Noticias destacadas de Hacker News
+Generado: 05/12/2026 06:00:14
+
+1. [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems) (248 pts)
+2. [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) (617 pts)
+3. [California to require businesses to provide customers with human support](https://calmatters.digitaldemocracy.org/bills/b-29278) (44 pts)
+4. [BetterSPICE is a free, open-source SPICE circuit simulator](https://bspicesim.com/) (120 pts)
+5. [What broke when I enabled PQC for Git and SSH](https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f) (123 pts)

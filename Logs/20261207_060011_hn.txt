@@ -1,0 +1,8 @@
+Noticias destacadas de Hacker News
+Generado: 07/12/2026 06:00:11
+
+1. [Hardware design rules you should never break](https://predictabledesigns.com/hardware-design-rules-never-break/) (276 pts)
+2. [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) (921 pts)
+3. [FreeCAD 26.3 released, moving to three releases a year](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3) (157 pts)
+4. [I spent $715 trying to claim the Pangram bounty using the LessWrong corpus](https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the) (162 pts)
+5. [Chess Openings](https://chess-visualization.joshuadam.com/) (68 pts)

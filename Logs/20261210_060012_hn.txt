@@ -1,0 +1,8 @@
+Noticias destacadas de Hacker News
+Generado: 10/12/2026 06:00:12
+
+1. [Cloudflare's forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/) (129 pts)
+2. [Run iOS 27 as an App on Android](https://github.com/tiann/iDroid) (298 pts)
+3. [Apple tests locking iPhone apps over missed device payments](https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/) (16 pts)
+4. [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/) (1107 pts)
+5. [Vevo Is Ending Operations, but the Music Videos Will Remain](https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/) (89 pts)

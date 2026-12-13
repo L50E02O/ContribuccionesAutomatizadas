@@ -1,0 +1,8 @@
+Noticias destacadas de Hacker News
+Generado: 12/12/2026 21:37:20
+
+1. [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/) (328 pts)
+2. [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/) (175 pts)
+3. [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) (492 pts)
+4. [Installing PWA just became way easier](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/) (63 pts)
+5. [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/) (95 pts)

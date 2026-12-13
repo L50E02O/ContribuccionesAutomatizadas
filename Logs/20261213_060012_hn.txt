@@ -1,0 +1,8 @@
+Noticias destacadas de Hacker News
+Generado: 13/12/2026 06:00:12
+
+1. [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/) (169 pts)
+2. [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798) (130 pts)
+3. [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/) (546 pts)
+4. [Ace Music V1 Flash: Local open weight text to song](https://github.com/ACE-Music/ACE-Music-V1-Flash) (19 pts)
+5. [The extended Riemann hypothesis](https://math.mit.edu/~drew/erh/) (380 pts)

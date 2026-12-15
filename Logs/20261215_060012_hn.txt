@@ -1,0 +1,8 @@
+Noticias destacadas de Hacker News
+Generado: 15/12/2026 06:00:12
+
+1. [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) (647 pts)
+2. [Skydive](https://openai.com/index/meet-skydive/) (1443 pts)
+3. [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/) (2186 pts)
+4. [How to get P-384 certificates from Let's Encrypt](https://sslboard.com/blog/p384-certificates-lets-encrypt.md/) (158 pts)
+5. [Qualcomm builds its next flagship phone chip like a laptop processor](https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html) (71 pts)

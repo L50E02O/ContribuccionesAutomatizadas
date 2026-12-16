@@ -1,0 +1,8 @@
+Noticias destacadas de Hacker News
+Generado: 16/12/2026 06:00:11
+
+1. [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74) (715 pts)
+2. [Fiat EV for €9990](https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore) (59 pts)
+3. [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) (2226 pts)
+4. [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) (242 pts)
+5. [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app) (19 pts)

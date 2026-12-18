@@ -1,0 +1,8 @@
+Noticias destacadas de Hacker News
+Generado: 18/12/2026 06:00:14
+
+1. [The Hacker News community in your city](https://meet.hn) (425 pts)
+2. [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem) (259 pts)
+3. [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/) (57 pts)
+4. [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) (1400 pts)
+5. [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) (1511 pts)

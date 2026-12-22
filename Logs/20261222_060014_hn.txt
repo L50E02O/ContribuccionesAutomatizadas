@@ -1,0 +1,8 @@
+Noticias destacadas de Hacker News
+Generado: 22/12/2026 06:00:14
+
+1. [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) (683 pts)
+2. ["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) (2160 pts)
+3. [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044) (182 pts)
+4. [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/) (730 pts)
+5. [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) (390 pts)

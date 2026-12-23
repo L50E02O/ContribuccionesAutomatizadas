@@ -1,0 +1,8 @@
+Noticias destacadas de Hacker News
+Generado: 23/12/2026 06:00:13
+
+1. [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart) (180 pts)
+2. [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) (1529 pts)
+3. [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938) (195 pts)
+4. [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888) (869 pts)
+5. [UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8) (202 pts)

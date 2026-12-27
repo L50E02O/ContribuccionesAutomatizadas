@@ -1,0 +1,8 @@
+Noticias destacadas de Hacker News
+Generado: 27/12/2026 06:00:13
+
+1. [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/) (135 pts)
+2. [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) (1053 pts)
+3. [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/) (15 pts)
+4. [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/) (336 pts)
+5. [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275) (87 pts)

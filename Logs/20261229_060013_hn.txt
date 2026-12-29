@@ -1,0 +1,8 @@
+Noticias destacadas de Hacker News
+Generado: 29/12/2026 06:00:13
+
+1. [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) (709 pts)
+2. [OpenRouter for Uncensored Models](https://openuncensored.com) (353 pts)
+3. [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) (642 pts)
+4. [Claymation with Three.js](https://github.com/fournarin/claymation) (853 pts)
+5. [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/) (476 pts)

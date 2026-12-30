@@ -1,0 +1,8 @@
+Noticias destacadas de Hacker News
+Generado: 30/12/2026 06:00:14
+
+1. [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202) (292 pts)
+2. [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) (1157 pts)
+3. [A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643) (68 pts)
+4. [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/) (9 pts)
+5. [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/) (127 pts)

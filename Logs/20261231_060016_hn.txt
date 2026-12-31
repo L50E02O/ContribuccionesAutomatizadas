@@ -1,0 +1,8 @@
+Noticias destacadas de Hacker News
+Generado: 31/12/2026 06:00:16
+
+1. [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) (266 pts)
+2. [Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite) (87 pts)
+3. [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763) (63 pts)
+4. [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) (611 pts)
+5. [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) (1165 pts)
